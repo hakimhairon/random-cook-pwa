@@ -1,0 +1,56 @@
+:root {
+  --color-bg: #f7f5ff;
+  --color-surface: #ffffff;
+  --color-surface-raised: #f0ecff;
+  --color-primary: #6c4dff;
+  --color-primary-ink: #ffffff;
+  --color-accent: #ffca3a;
+  --color-coral: #ff6b6b;
+  --color-mint: #35c98f;
+  --color-info: #3b82f6;
+  --color-text: #191829;
+  --color-text-muted: #68657a;
+  --color-danger: #c9344a;
+  --color-focus: #1d6eeb;
+  --color-border: #e4dffb;
+
+  --radius-card: 24px;
+  --radius-control: 14px;
+  --radius-pill: 999px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Nunito Sans', var(--font-body);
+
+  --shadow-sm: 0 1px 2px rgba(25, 24, 41, 0.08);
+  --shadow-md: 0 6px 18px rgba(25, 24, 41, 0.1);
+  --shadow-lg: 0 16px 40px rgba(25, 24, 41, 0.16);
+
+  --dur-quick: 130ms;
+  --dur-standard: 220ms;
+  --tap-target: 44px;
+}
+
+[data-theme='dark'] {
+  --color-bg: #10101a;
+  --color-surface: #1a1a28;
+  --color-surface-raised: #24243a;
+  --color-primary: #9b87ff;
+  --color-primary-ink: #10101a;
+  --color-accent: #ffd764;
+  --color-coral: #ff8585;
+  --color-mint: #58dcaa;
+  --color-info: #73a8ff;
+  --color-text: #f7f6ff;
+  --color-text-muted: #b9b5cb;
+  --color-danger: #ff788b;
+  --color-focus: #ffd764;
+  --color-border: #33334d;
+}
